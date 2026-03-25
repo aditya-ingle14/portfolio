@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Background: True black */
+    --background: 0 0% 5%;
+    --foreground: 0 0% 98%;
+    
+    /* Cards: Deep charcoal */
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+    
+    /* Popover */
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 98%;
+    
+    /* Primary: Black/Very dark */
+    --primary: 0 0% 6%;
+    --primary-foreground: 0 0% 98%;
+    
+    /* Secondary: Dark gray */
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+    
+    /* Muted: Mid gray */
+    --muted: 0 0% 35%;
+    --muted-foreground: 0 0% 75%;
+    
+    /* Accent: Vibrant Emerald Green #3EFF7E */
+    --accent: 145 100% 53%;
+    --accent-foreground: 0 0% 6%;
+    
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* Borders and inputs */
+    --border: 0 0% 18%;
+    --input: 0 0% 12%;
+    --ring: 145 100% 53%;
+    
+    /* Chart colors */
+    --chart-1: 145 100% 53%;
+    --chart-2: 0 0% 98%;
+    --chart-3: 0 0% 40%;
+    --chart-4: 145 70% 40%;
+    --chart-5: 145 100% 60%;
+    
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* Smooth transitions for better UX */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Modern card shadows */
+  .shadow-lg {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  }
+  
+  .shadow-xl {
+    box-shadow: 0 30px 60px rgba(62, 255, 126, 0.15), 0 0 40px rgba(62, 255, 126, 0.08);
+  }
+  
+  /* Card hover glow effect */
+  .card-hover {
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  
+  .card-hover:hover {
+    box-shadow: 0 30px 60px rgba(62, 255, 126, 0.2), 0 0 60px rgba(62, 255, 126, 0.12);
+    transform: translateY(-4px);
+  }
+  
+  /* Professional button styles */
+  button, a {
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  
+  /* Smooth hover effects */
+  a:hover {
+    text-decoration: none;
+  }
+  
+  /* Accent glow for interactive elements */
+  .accent-glow {
+    box-shadow: inset 0 0 20px rgba(62, 255, 126, 0.1);
+  }
+}
